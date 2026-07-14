@@ -30,12 +30,6 @@ const projArr = [
     },
 
     { 
-      title: 'FORKIFY FOOD ( JS )', 
-      img: './Forkify.png', 
-      link: 'https://forkify-zyd.netlify.app/'
-    },
-
-    { 
       title: 'OMNIFOOD ( HTML CSS JS )', 
       img: './omnifood.png',
       link: 'https://omnifood-v2-zyd.netlify.app/'
