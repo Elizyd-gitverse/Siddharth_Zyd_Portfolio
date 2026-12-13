@@ -6,6 +6,7 @@
     grid-template-columns: repeat(2, 1fr);
     /* gap: 5rem; */
     position: relative;
+    overflow-y: scroll;
 }
 
 .slideright {
@@ -66,6 +67,13 @@ li p {
 
 .iconChild {
 background-color: var(--primaryColor);
+}
+
+
+@media(max-width: 68em) { 
+  .academic {
+    height: 81vh;
+  }
 }
 
 
