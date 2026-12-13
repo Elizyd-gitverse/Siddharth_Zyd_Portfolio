@@ -38,11 +38,12 @@
     gap: 1rem;
 }
 
+
 .project ul li p,
 .project ul li a {
     grid-column: 2 / -1;
     margin:  0;
-    font-size: 1.6rem;
+    font-size: 1.4rem;
     font-weight: 900;
     color: #1971c2;
 }
@@ -64,6 +65,13 @@
     animation: global(popup) 1s linear;
 }
 
+@media(max-width: 48em) {   
+ .project ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr)
+ }
+}
+
 @media(max-width: 35em) {
  .project {
     display: flex; 
@@ -81,17 +89,8 @@
     gap: 1.5rem;
  }
 
- .project ul li p,
- .project ul li a {
-    font-size: 1.4rem;
- }
+ .project ul li h2 {
+  font-size: 1.7rem;
+}
 
- .project ul li a img {
-    width: 15rem;
-    height: 13rem;
- }
-
- /* section {
-    padding: 3rem;
- } */
 }

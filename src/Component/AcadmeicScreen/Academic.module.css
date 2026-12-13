@@ -24,9 +24,10 @@
 }
 
 .academic h3 {
-    margin-bottom: 1rem;
+    margin: 1rem 0;
     color: #333;
     margin-left: 1.5rem;
+    font-size: 1.6rem;
 }
 
 .academic ul li {
@@ -42,15 +43,15 @@ li div {
 }
 
 li h2 {
-    font-size: 1.4rem;
+    font-size: 1.6rem;
     color: #333;
 }
 
 li p {
-    font-size: 1.4rem;
+    font-size: 1.8rem;
     margin-top: 0.5rem;
     margin-left: 1.5rem;
-    color: #444;
+    color: #fc1010;
 }
 
 .academic img {
@@ -63,83 +64,16 @@ li p {
     background-color: var(--secondaryColor);
 }
 
-/* BOX SKILLS */
-.box {
-    position: absolute;
-    top: 40rem;
-    color: #1c1a1a;
-    width: 30rem;
-    padding: 2rem 0;
-    background-color: var(--redBackground);
-    border-radius: 4rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 2rem;
-    animation: global(slideup) 1s linear;
-    box-shadow: 0 0 1rem 0.1rem var(--primaryColor);
-    transition: 1s all;
-}
-
-.box:hover {
-    transform: translateY(-1.8rem);
-    z-index: 1000;
-    box-shadow: 0 0 0.2rem 1rem var(--primaryColor);
-}
-
-.skills {
-   left: 10rem;
-}
-
-.hobbies {
-    right: 10rem;
-}
-
 .iconChild {
 background-color: var(--primaryColor);
 }
 
-.box h1 {
-    font-size: 2.4rem;
-    font-weight: 900;
-}
-
-.box ul {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    font-size: 1.6rem;
-    font-family: 'rubik';
-}
 
 @media(max-width: 35em) {
   .academic {
-    height: 100vh;
+    height: 78.5vh;
   }
-
- .box {
-    padding: 1rem 0;
-    top: auto;
- }
-
- .box h1 {
-    font-size: 2em;
-}
-
-.box ul {
-    font-size: 1.4rem;
-}
-
- .skills {
-   left: 5rem;
-   bottom: 20rem;
- }
-
- .hobbies {
-    right: 5rem;
-    bottom: -2rem;
- }
-
+  
  .academic {
     grid-template-columns: 1fr;
   }
@@ -150,6 +84,7 @@ background-color: var(--primaryColor);
     grid-template-columns: auto 1fr;
     row-gap: 3rem;
   }
+
 
   .academic h1 {
     margin: 0rem 0rem;
@@ -167,7 +102,7 @@ background-color: var(--primaryColor);
   }
 
   .academic img {
-    width: 80%
+    width: 65%
   }
 
  }

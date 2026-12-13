@@ -5,7 +5,7 @@ import Contact from "./Component/Contact/Contact";
 export default function AppLayout() {
     
     return (
-        <>
+        <div className="content">
          <NavBar />
 
          <main>
@@ -13,6 +13,6 @@ export default function AppLayout() {
          </main>
 
          <Contact />
-        </>
+        </div>
     )
 }

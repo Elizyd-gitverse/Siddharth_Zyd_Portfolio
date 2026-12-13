@@ -33,13 +33,7 @@ const projArr = [
       title: 'OMNIFOOD ( HTML CSS JS )', 
       img: './omnifood.png',
       link: 'https://omnifood-v2-zyd.netlify.app/'
-    },
-
-    { 
-      title: 'DARK & LIGHT ( HTML CSS JS )', 
-      img: './dark&light.png',
-      link: 'https://dark-light-elizyd.netlify.app/'
-    },
+    }
 ];
 
 export default projArr

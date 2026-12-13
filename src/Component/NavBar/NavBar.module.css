@@ -58,10 +58,4 @@
   border-bottom: 2px solid var(--greyBlack);
 }
 
-@media(max-width: 35em) {
-  .nav,
-  .author {
-    font-size: 1.2rem;
- }
-}
 

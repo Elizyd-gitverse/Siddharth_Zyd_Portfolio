@@ -36,9 +36,11 @@ body {
  background-color: rgba(98, 100, 101, 0.848);
 }
 
+
 section {
     padding: 11rem;
 }
+
 
 .sectionHeader {
     font-size: 2rem;
@@ -61,7 +63,25 @@ section {
     justify-self: center;
 }
 
-@media(max-width: 30em) {
+
+@media(max-width: 68em) {   
+html {
+    font-size: 56%;
+}
+}
+
+@media(max-width: 48em) {   
+html {
+    font-size: 46%;
+}
+}
+
+@media(max-width: 35em) {
+    
+html {
+    font-size: 35%;
+}
+
    .icon {
     font-size: 2rem;
     padding: 1.4rem;   

@@ -12,7 +12,7 @@ export default function Academic() {
                 <ion-icon className={`icon ${style.headIcon}`} name="school"></ion-icon>
                 <h1 className='sectionHeader'>ACADEMIC</h1>
                 <ul>
-                   {acadArr.map(acadObj => <List acadObj={acadObj} key={acadObj.iconName}/>)} 
+                   {acadArr.map(acadObj => <List acadObj={acadObj} key={acadObj.score}/>)} 
                    <ListCourse/>
                 </ul>
             </div>
@@ -41,11 +41,12 @@ function ListCourse() {
   return (
     <li>
        <ion-icon className={`icon iconsmall ${style.headIcon}`}  name="logo-octocat"></ion-icon> 
-       <h2>LEARNING & CERTIFICATE</h2>  
+       <h2>LEARNING & CERTIFICATE :-</h2>  
        <div>
          <h3>1. HTML5 & CSS3</h3>
          <h3>2. JavaScript (ES6+)</h3>
          <h3>3. React</h3>
+         <h3>4. NodeJS</h3>
        </div>
     </li>
   )

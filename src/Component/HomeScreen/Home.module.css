@@ -1,9 +1,7 @@
-.hero {
-    position: relative;
-}
+
 
 .home {
-    height: 85vh;
+    height: 90vh;
     width: 100vw;
     background-image:  linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),url('https://static1.srcdn.com/wordpress/wp-content/uploads/2023/12/onepiecewanoending.jpg');
     background-size: cover;
@@ -13,11 +11,14 @@
     align-items: center;
     justify-content: center;
     margin-bottom: 15rem;
+    position: relative;
+
 }
 
 .header {
     max-width: 90rem;
     transform: translateY(30%);
+    padding: 4rem;
 }
 
 .header h1 {
@@ -41,18 +42,9 @@
 /* MOBILE SCRREN */
 
 @media(max-width: 35em) {
-    
- html {
-    font-size: 50%;
-    scroll-behavior: smooth;
-    overflow-x: hidden;
-    line-height: 1.6;
- }
-
-
  .home {
     position: relative;
-    height: 90vh;
+    height: 70vh;
     align-items: start;
  }
 
@@ -67,12 +59,6 @@
  .header h1 {
    font-size: 4rem;
  }
-
-.header p {
-    font-size: 1.8rem;
-    margin: 1rem 7rem;
-}
-
 }
 
 
