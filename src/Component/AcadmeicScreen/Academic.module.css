@@ -7,6 +7,8 @@
     /* gap: 5rem; */
     position: relative;
     overflow-y: scroll;
+    height: 100dvh;
+
 }
 
 .slideright {
@@ -70,18 +72,9 @@ background-color: var(--primaryColor);
 }
 
 
-@media(max-width: 68em) { 
-  .academic {
-    height: 81vh;
-  }
-}
 
 
 @media(max-width: 35em) {
-  .academic {
-    height: 78.5vh;
-  }
-  
  .academic {
     grid-template-columns: 1fr;
   }
@@ -109,9 +102,6 @@ background-color: var(--primaryColor);
      column-gap: 2.5rem;
   }
 
-  .academic img {
-    width: 65%
-  }
 
  }
 

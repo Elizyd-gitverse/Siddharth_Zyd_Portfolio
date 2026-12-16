@@ -3,7 +3,7 @@
    grid-template-rows: auto 1fr;
    row-gap: 6rem;
    background-color: var(--blueBackground);
-   height: 84vh;
+   height: 100dvh;
    overflow-y: scroll;
 }
 
@@ -73,10 +73,6 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr)
  }
-
- .project {
-    height: 78vh;
- }
 }
 
 @media(max-width: 35em) {
@@ -85,7 +81,6 @@
     flex-direction: column;
     row-gap: 3rem;
     padding: 10rem 4rem;
-    height: 85vh;
  }
 
  .project ul {

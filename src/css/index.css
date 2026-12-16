@@ -37,8 +37,14 @@ body {
 }
 
 
+.content {
+    display: grid;
+    grid-template-rows: 1fr auto;
+}
+
 section {
-    padding: 11rem;
+    padding-top: 10rem;
+   
 }
 
 
