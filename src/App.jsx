@@ -5,6 +5,8 @@ import Hero from './Page/Hero/Hero'
 import Loader from './ui/Loader/Loader'
 import Projects from './Page/Projects/Projects'
 import Contact from './Page/Contact/Contact'
+import { useGSAP } from '@gsap/react'
+import gsap from 'gsap'
 
 export default function App() {
 
@@ -25,6 +27,24 @@ export default function App() {
     setTheme(theme => theme === "sun" ? "moon" : "sun")
   }
 
+
+  useGSAP(() => {
+    // on loading === true this gsap wont execute
+    if(isLoading) return
+
+    gsap.from(".progressBar", {
+      width: "0%",
+      ease: "none",
+      scrollTrigger: {
+        trigger: ".app",
+        start: "top top",
+        end: "bottom bottom",
+        scrub: 1,
+      }
+    })
+    //  dependancy = isLoading need cuz state changes based on this isLoadig state the gsap execute
+  }, [isLoading])
+
   
   return (
     <div className="app">
@@ -34,12 +54,12 @@ export default function App() {
       <Header theme={theme} handleTheme={handleTheme}/>
 
       <main>
+        <div className='progressBar'></div>
         <Hero theme={theme}/>
         <Projects />
+        <Contact />
       </main>
 
-      <Contact />
-      
        </> 
        }
     </div>
