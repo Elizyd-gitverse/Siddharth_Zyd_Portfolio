@@ -1,0 +1,87 @@
+.project {
+    background-color: var(--secondary-color);
+    padding-top: 11rem;
+    padding-bottom: 6rem;
+}
+
+
+.ProjectContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.ProjectContainer {
+    min-width: clamp(20rem, 25vw, 40rem);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    gap: 4rem;
+    margin: 3rem 0;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap:0.7rem;
+  justify-self: self-start;
+  
+}
+
+.box span {
+    color:var(--primary-color);
+}
+
+.ImgBox {
+   width: clamp(25rem, 25vw, 30rem );
+   height: clamp(25rem, 25vw, 25rem );
+   margin-top: auto;
+   overflow: hidden;
+   border: 0.4rem solid var(--primary-color);
+}
+
+.ImgBox img{
+    width: 100%;
+    height: 100%;
+    object-position: top;
+    object-fit: cover;
+    transition: all 1s;
+}
+
+.ImgBox img:hover {
+        scale: 1.1;
+}
+
+.techFlex {
+    display: flex;
+    align-items: start;
+
+}
+
+.projectTitle {
+    display: flex;
+    align-items: end;
+    gap:1rem
+}
+
+.projectTitle img {
+    width: 3rem;  
+}
+
+@media(max-width:48em) {
+   .ProjectContainer {
+    grid-template-columns: repeat(2, 1fr);
+   }
+}
+
+@media(max-width:35em) {
+   .ProjectContainer {
+    grid-template-columns: repeat(1, 1fr);
+   }
+
+   .ImgBox {
+   width: 30rem;
+   height: 20rem;  
+   }
+}

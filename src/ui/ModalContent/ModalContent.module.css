@@ -1,0 +1,23 @@
+
+/* relative for img */
+.modalImg {
+  height: 50rem;
+  width: 30rem;
+  position: relative;
+}
+
+.modalBackImg {
+  position: absolute;
+  width: 100%;
+  height: 100%; 
+}
+
+.modalImg .fire {
+  position: absolute;
+  width: 3.2rem;
+  height: 3.2rem;
+  bottom: 3rem;
+  right: 20px;
+  rotate: 20deg;
+  filter: none;
+}

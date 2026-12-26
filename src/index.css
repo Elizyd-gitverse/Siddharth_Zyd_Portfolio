@@ -1,0 +1,63 @@
+:root {
+   --primary-color: #790B13;
+   --secondary-color: #FFF0DC;
+   --bg-opacity: #f37d7d68;
+}
+
+[data-theme="moon"] {
+  --primary-color: #0F1B3D;
+  --secondary-color: #ACC8E5;
+  --bg-opacity: #4dabf795;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Press Start 2P",sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+
+p {
+  font-family: "rubik" ;
+  font-size: clamp(1.3rem, 1.2vw, 1.4rem);
+  color: var(--primary-color);
+  
+}
+
+/* 10 12 14 16 18 20 24 30 36 44 52 60 68 */
+.container {
+  max-width: 120rem;
+  margin: 0 auto;
+  padding: 0 4rem;
+}
+
+.head {
+     font-size: clamp(2.4rem, 2vw, 4rem);
+     margin-bottom: 2rem;
+     color: var(--primary-color);
+}
+
+@media(max-width: 48em) {
+ .head {
+  text-align: center;
+ }
+}
+
+
+
+
+
+
