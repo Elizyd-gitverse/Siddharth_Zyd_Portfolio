@@ -2,13 +2,13 @@
 Build This Pixel Like Portfolio using React Framework, Added Animation Using useGsap and Motion
 
 
-#⚙️ Build Using
+# ⚙️ Build Using
 - React -- Framework
 - Module CS -- Styling
 - Motion -- Modal Component Draggable
 - GSAP -- Animation
 
-#🚀 Credits And Inspiration
+# 🚀 Credits And Inspiration
 - Icon From Flaticon
 - Font From Google Fonts
 - Images From Pinterest
