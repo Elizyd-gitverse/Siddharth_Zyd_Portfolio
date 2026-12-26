@@ -42,7 +42,7 @@ import dishIcon  from "../assets/icons/dish.png"
     {
       img: movie,
       title: "Movie Search",
-      techlist: "React, Custom Hooks, useEffec",
+      techlist: "React, Custom Hooks, useEffect",
       href: "https://moviesearch-zyd.netlify.app/",
       icon: cinemaIcon 
     },
