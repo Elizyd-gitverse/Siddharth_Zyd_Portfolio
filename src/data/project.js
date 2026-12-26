@@ -35,7 +35,7 @@ import dishIcon  from "../assets/icons/dish.png"
       img: quiz,
       title: "React Quiz",
       techlist: "React, useReducer, Hooks",
-      href: "https://worldtour-zyd.netlify.app/" ,
+      href: "https://reactquiz-zyd.netlify.app/" ,
       icon: quizIcon
     },
 

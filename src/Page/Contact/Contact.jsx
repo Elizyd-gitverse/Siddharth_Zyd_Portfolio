@@ -15,7 +15,7 @@ export default function Contact() {
             <div className={style.box}>
             <h1>Let's Connect</h1>
                 <div className={style.contactFlex}>
-                    <FigureButton figure={call} text="Call" href="tel:93724826354662634072"/>
+                    <FigureButton figure={call} text="Call" href="tel:9372434072"/>
                     <FigureButton figure={mail} text="Mail" href="mailto:siddhartheligeti123@gmail.com"/>
                     <FigureButton figure={git} text="Git" href="https://github.com/Elizyd-gitverse"/>
                 </div> 
