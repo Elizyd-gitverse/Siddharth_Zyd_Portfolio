@@ -4,7 +4,7 @@ Build This Pixel Like Portfolio using React Framework, Added Animation Using use
 
 ## ⚙️ Build Using
 - React -- Framework
-- Module CS -- Styling
+- Module CSS -- Styling
 - Motion -- Modal Component Draggable
 - GSAP -- Animation
 
