@@ -14,7 +14,7 @@ export default function About() {
                 <img src={me} alt="my pic"/>
             </div>
                 <img src={smile} className={style.figure} alt="smile icon"/>
-                <p>Hi Im Siddharth Eligeti, I'm into to design and animation so i implement them in my code, In my free Time I like to Play Video Game and Code, watch Anime and Code, I learn From Spidey To be Techy.</p>
+                <p>Hi Im Siddharth Eligeti, Along With Coding I'm into to design and animation so i implement them in my code, In my free Time I like to Play Video Game and Code, watch Anime and Code, I learn From Spidey To be Techy.</p>
         </div>
         </>
     )
