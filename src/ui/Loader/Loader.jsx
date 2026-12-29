@@ -13,7 +13,7 @@ export default function Loader({setIsLoading}) {
         document.fonts.ready.then(() => {
             gsap.set(`h1`, {visibility: "visible"})
             SplitText.create("h1", {
-                type: "chars",
+                type: "chars, lines",
                 autoSplit: true,
                 onSplit: (self) => {
                     return gsap.from(self.chars, {
