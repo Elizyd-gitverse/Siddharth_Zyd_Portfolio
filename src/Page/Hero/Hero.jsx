@@ -5,6 +5,7 @@ import remote from "../../assets/figures/remote.webp"
 import resume from "../../assets/figures/resume.webp"
 
 import style from './Hero.module.css'
+import styleHeader from "../../components/Header/Header.module.css"
 import Modal from '../../components/Modal/Modal'
 import Skill from '../../components/Skill/Skill'
 import { useState } from 'react'
@@ -91,12 +92,30 @@ export default function Hero({theme}) {
           }
         })
       })
-        
+
+      //4. nav Bar sticky
+      gsap.timeline({
+        scrollTrigger: {
+          trigger: `.${style.hero}`,
+          start: "bottom 10%",
+          end: "bottom 10%",
+          scrub: 1 
+        }
+      }).to(`.${styleHeader.header}`, {
+         marginTop: 0,
+         padding: 0,
+         ease: "power1.out"
+      }).to(`.${styleHeader.header} nav`, {
+         borderRadius: 0,
+         border: "2px solid transparent",
+         boxShadow: "0 0.5rem 2rem 0 #000",
+         ease: "power3.in"
+      },"<")
      }, [])
 
     return (
         <section className={style.hero} id='Home'>
-         <img src={theme === "sun" ? morning : night } alt="backdrop image"/>
+         <img src={theme === "sun" ? morning : night } alt="background"/>
 
          {/* Hero Container */}
          <div className={style.heroContent}>

@@ -37,7 +37,7 @@ export default function Header({theme, handleTheme}) {
     return (
         <header className={style.header}>
                 <nav>
-                  <a href='#Home' className={style.logo}>
+                  <a href='#Home' className={style.logo} onClick={() => setOpenMenu(false)}>
                     <img src={logo} alt='logo'/>
                     <span>Sid</span>
                   </a>
